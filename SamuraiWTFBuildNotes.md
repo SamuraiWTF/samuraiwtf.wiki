@@ -13,11 +13,8 @@ Login (samurai/samurai) and perform the following tweaks, using a right-click an
 ## Chrome
 Start up Chrome and make the following changes:
 * import the bookmarks file ~/chrome_bookmarks.html. If this worked you should have a set of bookmarks starting with dojo-basic.
-* Select the _Reset DB_ bookmark.  Then (optionally) remove it. There is now a link in the dojo-basic menu to reset again if you need to.
-* Open a terminal window and set up the scavenger database:
-```cd /opt/targets/samurai-dojo-docker/apps/Samurai-Dojo/scavenger/
-sudo ./init_db.sh
-```
+* Select the _Reset DB_ bookmark. Currently the dojo basic database does not self-initialize.
+* Open up the preferences and unselect all the features where Chrome tries to be helpful, such as remembering passwords, auto-correcting URLs, etc...  We want to minimize how much these features interfere with the test.
 ## Foxy Proxy
 Foxy Proxy is a Chrome and Firefox extension.  Set up a Foxy Proxy entry to listen on localhost port 8080.  This will be used by the interception proxy (typically Burp or Zap).
 
